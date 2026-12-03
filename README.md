@@ -100,5 +100,5 @@ jupyter notebook housing_price_analysis.ipynb
 
 ## 关于
 
-中国地质大学（武汉）信息管理与信息系统专业 · 课程项目整理
+中国地质大学（武汉）信息管理与信息系统专业 · 赵婉竹
 
