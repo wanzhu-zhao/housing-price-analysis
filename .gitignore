@@ -1,0 +1,32 @@
+# ---- 数据：完整数据集不入库，只保留样本 ----
+data/*.csv
+!data/house_sales_sample.csv
+*.xlsx
+*.xls
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.nbconvert.ipynb
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- 系统与临时文件 ----
+desktop.ini
+*~
+*.tmp
